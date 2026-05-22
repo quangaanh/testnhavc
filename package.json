@@ -1,0 +1,23 @@
+{
+  "name": "bot-nhac",
+  "version": "1.0.0",
+  "description": "Discord music bot with Bầu Cua Tôm Cá game",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@distube/ytdl-core": "^4.16.12",
+    "@distube/ytsr": "^2.0.4",
+    "@napi-rs/canvas": "^1.0.0",
+    "@ziplayer/plugin": "^0.3.3",
+    "discord.js": "^14.0.0",
+    "dotenv": "^16.0.0",
+    "ffmpeg-static": "^5.3.0",
+    "libsodium-wrappers": "^0.8.4",
+    "opusscript": "^0.1.1",
+    "pg": "^8.21.0",
+    "sodium-native": "^5.1.0",
+    "ziplayer": "^0.3.6"
+  }
+}

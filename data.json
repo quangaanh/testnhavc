@@ -1,0 +1,22 @@
+{
+  "users": {
+    "123456789": {
+      "balance": 5000,
+      "bets": {},
+      "history": []
+    },
+    "<your_user_id>": {
+      "balance": 0,
+      "bets": {
+        "Bầu": 1000
+      },
+      "history": []
+    },
+    "1135755772127629545": {
+      "balance": 1000,
+      "bets": {},
+      "history": []
+    }
+  },
+  "games": []
+}

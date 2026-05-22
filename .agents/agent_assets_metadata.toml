@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "lpEPR9ZxT8jLjkODqQ4lj"
+uri = "file://screenshots/me_preview.png"
+type = "image"
+title = "Preview !me (PNG render)"
